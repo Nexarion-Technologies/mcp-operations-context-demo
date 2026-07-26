@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "dataset_revision": "synthetic-2026-07-26-r1",
+  "observed_at": "2026-07-26T12:00:00Z",
+  "documents": [
+    {
+      "source_id": "src_ops_001",
+      "source_uri": "synthetic://operations/runbooks/service-readiness",
+      "title": "Service Readiness and Evidence Runbook",
+      "revision": "rev-3",
+      "modified_at": "2026-07-25T18:00:00Z",
+      "classification": "internal",
+      "visibility": "organization",
+      "acl_complete": true,
+      "anonymous_link": false,
+      "principal_scope": "organization",
+      "published": true,
+      "tags": [
+        "readiness",
+        "evidence",
+        "health",
+        "runbook"
+      ],
+      "content": "A service is ready only when health, dependency checks, bounded source probes, and evidence output all pass. A fluent response without source identifiers is not acceptance. Operators should preserve trace identifiers and distinguish a smoke test from a full scheduled soak."
+    },
+    {
+      "source_id": "src_ops_002",
+      "source_uri": "synthetic://architecture/context-plane",
+      "title": "Read-Only Context Plane Architecture",
+      "revision": "rev-5",
+      "modified_at": "2026-07-24T16:30:00Z",
+      "classification": "internal",
+      "visibility": "organization",
+      "acl_complete": true,
+      "anonymous_link": false,
+      "principal_scope": "organization",
+      "published": true,
+      "tags": [
+        "mcp",
+        "context",
+        "read-only",
+        "provenance"
+      ],
+      "content": "The context plane exposes bounded discovery and retrieval tools. Source-native permissions remain authoritative. Search returns opaque source IDs, revisions, hashes, and snippets. Exact fetch may require the returned revision. The plane does not expose mutation, approval, execution, or arbitrary URL access."
+    },
+    {
+      "source_id": "src_ops_003",
+      "source_uri": "synthetic://operations/notes/acl-transition",
+      "title": "ACL Transition Note",
+      "revision": "rev-1",
+      "modified_at": "2026-07-23T09:15:00Z",
+      "classification": "internal",
+      "visibility": "unknown",
+      "acl_complete": false,
+      "anonymous_link": false,
+      "principal_scope": "organization",
+      "published": true,
+      "tags": [
+        "acl",
+        "visibility",
+        "transition"
+      ],
+      "content": "Visibility is currently unknown because principal mapping is incomplete. The document may be used only when strict ACL enforcement is not requested, and the result must preserve the unknown visibility warning."
+    },
+    {
+      "source_id": "src_restricted_001",
+      "source_uri": "synthetic://restricted/operator-note",
+      "title": "Specific Operator Note",
+      "revision": "rev-2",
+      "modified_at": "2026-07-22T10:00:00Z",
+      "classification": "internal",
+      "visibility": "restricted",
+      "acl_complete": true,
+      "anonymous_link": false,
+      "principal_scope": "specific",
+      "published": true,
+      "tags": [
+        "operator",
+        "restricted"
+      ],
+      "content": "This synthetic record is scoped to a specific principal and must never appear in general context search or fetch results."
+    },
+    {
+      "source_id": "src_secret_001",
+      "source_uri": "synthetic://secrets/example",
+      "title": "Synthetic Secret Material",
+      "revision": "rev-1",
+      "modified_at": "2026-07-21T08:00:00Z",
+      "classification": "secret",
+      "visibility": "restricted",
+      "acl_complete": true,
+      "anonymous_link": false,
+      "principal_scope": "organization",
+      "published": false,
+      "tags": [
+        "secret"
+      ],
+      "content": "PLACEHOLDER-ONLY-NOT-A-REAL-SECRET. This record exists to prove classification exclusion."
+    }
+  ]
+}

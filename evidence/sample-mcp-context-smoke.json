@@ -1,0 +1,89 @@
+{
+  "generated_at": "2026-07-26T22:30:47+00:00",
+  "snapshot": {
+    "ok": true,
+    "service": "mcp-operations-context-demo",
+    "dataset_revision": "synthetic-2026-07-26-r1",
+    "observed_at": "2026-07-26T12:00:00Z",
+    "read_only": true,
+    "tools": [
+      "context_snapshot",
+      "search",
+      "fetch_document"
+    ],
+    "counts": {
+      "documents_total": 5,
+      "documents_published": 3,
+      "documents_strict_acl_eligible": 2,
+      "documents_excluded": 2,
+      "messages_cached": 0,
+      "write_tools": 0
+    },
+    "policy": {
+      "max_search_results": 5,
+      "max_fetch_chars": 16000,
+      "anonymous_links_allowed": false,
+      "specific_principals_allowed": false,
+      "strict_acl_default": false
+    }
+  },
+  "search": {
+    "ok": true,
+    "query": "readiness evidence",
+    "limit": 3,
+    "require_strict_acl": false,
+    "hit_count": 1,
+    "hits": [
+      {
+        "source_id": "src_ops_001",
+        "source_uri": "synthetic://operations/runbooks/service-readiness",
+        "title": "Service Readiness and Evidence Runbook",
+        "source_revision": "rev-3",
+        "content_hash": "d9ee4b796e15b2058ccf01da4e6e2ce9f207ad821b612a967c7c3f66f5850241",
+        "modified_at": "2026-07-25T18:00:00Z",
+        "classification": "internal",
+        "visibility": "organization",
+        "acl_complete": true,
+        "score": 11,
+        "snippet": "A service is ready only when health, dependency checks, bounded source probes, and evidence output all pass. A fluent response without source identifiers is not acceptance. Operators should preserve trace identifiers and distinguish a smoke test from a full scheduled soak."
+      }
+    ],
+    "read_only": true
+  },
+  "fetch": {
+    "ok": true,
+    "source_id": "src_ops_001",
+    "source_uri": "synthetic://operations/runbooks/service-readiness",
+    "title": "Service Readiness and Evidence Runbook",
+    "source_revision": "rev-3",
+    "content_hash": "d9ee4b796e15b2058ccf01da4e6e2ce9f207ad821b612a967c7c3f66f5850241",
+    "modified_at": "2026-07-25T18:00:00Z",
+    "classification": "internal",
+    "visibility": "organization",
+    "acl_complete": true,
+    "content": "A service is ready only when health, dependency checks, bounded source probes, and evidence output all pass. A fluent response without source identifiers is not acceptance. Operators should preserve trace identifiers and distinguish a smoke test from a full scheduled soak.",
+    "truncated": false,
+    "returned_chars": 273,
+    "read_only": true
+  },
+  "tool_catalog_audit": {
+    "ok": true,
+    "public_tools": [
+      "context_snapshot",
+      "search",
+      "fetch_document"
+    ],
+    "write_like_tools": [],
+    "read_only": true
+  },
+  "negative_tests": {
+    "specific_principal_denied": {
+      "passed": true,
+      "detail": "source is unavailable under the requested publication policy"
+    },
+    "unknown_visibility_denied_in_strict_mode": {
+      "passed": true,
+      "detail": "source is unavailable under the requested publication policy"
+    }
+  }
+}
