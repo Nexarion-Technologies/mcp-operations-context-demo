@@ -7,3 +7,7 @@ change with updated server code, tests, transport security, and evidence.
 Do not broaden the dependency to an unbounded major version merely to silence a
 dependency tool. Protocol and SDK transitions deserve explicit review because
 transport, lifecycle, and tool semantics may change.
+
+mcp 2.x is intentionally excluded: it renames `mcp.server.fastmcp.FastMCP` to
+`MCPServer`, so `mcp>=1.27,<3` installs a version this server cannot import.
+Dependabot is configured to skip mcp major-version updates for that reason.
