@@ -15,6 +15,16 @@ content hashes, and conservative publication rules.
 
 No write, delete, execute, approval, credential, or arbitrary URL tool exists.
 
+## See it running
+
+Real run of the server and the MCP Python SDK client over stdio. All documents are synthetic.
+
+![A small MCP client (scripts/mcp_client_demo](docs/images/screenshots/mcp-client-session.png)
+*A small MCP client (scripts/mcp_client_demo.py) starts the server over stdio, initializes, lists the three tools and calls search.*
+
+![Secret, restricted and unknown-visibility records are refused; an approved record returns with revision and hash provenance (scripts/mcp_client_policy](docs/images/screenshots/publication-policy.png)
+*Secret, restricted and unknown-visibility records are refused; an approved record returns with revision and hash provenance (scripts/mcp_client_policy.py).*
+
 ## Quick start
 
 ```bash
